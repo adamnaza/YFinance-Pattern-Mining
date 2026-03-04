@@ -1,0 +1,66 @@
+support,itemsets,length
+0.9054619015509103,frozenset({'Normal'}),1
+0.7295122499438076,frozenset({'Neutral'}),1
+0.6681501461002473,"frozenset({'Neutral', 'Normal'})",2
+0.44765115756349744,frozenset({'Positive'}),1
+0.4117779276241852,frozenset({'Mild_Up'}),1
+0.4073274893234435,"frozenset({'Positive', 'Normal'})",2
+0.38835693414250394,"frozenset({'Mild_Up', 'Normal'})",2
+0.3734322319622387,frozenset({'Mild_Down'}),1
+0.36619465048325467,frozenset({'Negative'}),1
+0.34758372668015286,"frozenset({'Mild_Down', 'Normal'})",2
+0.33396268824454933,"frozenset({'Negative', 'Normal'})",2
+0.31944257136435156,"frozenset({'Positive', 'Neutral'})",2
+0.29390874353787366,"frozenset({'Positive', 'Neutral', 'Normal'})",3
+0.2912115082040908,"frozenset({'Mild_Up', 'Neutral'})",2
+0.278894133513149,"frozenset({'Mild_Down', 'Neutral'})",2
+0.27534277365700155,"frozenset({'Mild_Up', 'Neutral', 'Normal'})",3
+0.2692739941559901,"frozenset({'Neutral', 'Negative'})",2
+0.2610024724657226,"frozenset({'Mild_Down', 'Neutral', 'Normal'})",3
+0.24706675657451113,"frozenset({'Neutral', 'Negative', 'Normal'})",3
+0.1957293773881771,"frozenset({'Mild_Up', 'Positive'})",2
+0.18444594290851876,"frozenset({'Mild_Up', 'Positive', 'Normal'})",3
+0.17963587322993932,frozenset({'Overbought'}),1
+0.16871207012811867,"frozenset({'Mild_Down', 'Positive'})",2
+0.16304787592717465,"frozenset({'Overbought', 'Normal'})",2
+0.15756349741514947,"frozenset({'Mild_Down', 'Positive', 'Normal'})",3
+0.1561249719037986,"frozenset({'Mild_Up', 'Negative'})",2
+0.14695437176893683,"frozenset({'Mild_Up', 'Negative', 'Normal'})",3
+0.14452685996853226,"frozenset({'Mild_Down', 'Negative'})",2
+0.1378736794785345,"frozenset({'Mild_Up', 'Positive', 'Neutral'})",3
+0.13450213531130592,"frozenset({'Mild_Down', 'Negative', 'Normal'})",3
+0.13032142054394247,"frozenset({'Mild_Up', 'Positive', 'Neutral', 'Normal'})",4
+0.12169026747583726,"frozenset({'Mild_Down', 'Positive', 'Neutral'})",3
+0.11440773207462351,"frozenset({'Mild_Down', 'Positive', 'Neutral', 'Normal'})",4
+0.1131040683299618,frozenset({'Strong_Up'}),1
+0.11081141829624634,"frozenset({'Mild_Down', 'Neutral', 'Negative'})",3
+0.10932793886266577,"frozenset({'Mild_Up', 'Neutral', 'Negative'})",3
+0.1069453809844909,frozenset({'Strong_Pos'}),1
+0.1032591593616543,"frozenset({'Mild_Down', 'Neutral', 'Negative', 'Normal'})",4
+0.10289952798381659,"frozenset({'Mild_Up', 'Neutral', 'Negative', 'Normal'})",4
+0.10168577208361429,frozenset({'Strong_Down'}),1
+0.09539222297145426,"frozenset({'Overbought', 'Mild_Up'})",2
+0.09453809844908968,"frozenset({'Strong_Pos', 'Normal'})",2
+0.09291975724881996,"frozenset({'Strong_Up', 'Normal'})",2
+0.09085187682625309,frozenset({'Oversold'}),1
+0.09022252191503709,"frozenset({'Overbought', 'Mild_Up', 'Normal'})",3
+0.08864913463699708,"frozenset({'Overbought', 'Positive'})",2
+0.08258035513598562,"frozenset({'Strong_Up', 'Neutral'})",2
+0.08190604630253989,"frozenset({'Strong_Pos', 'Neutral'})",2
+0.08082715216902675,frozenset({'High'}),1
+0.08051247471341874,"frozenset({'Overbought', 'Positive', 'Normal'})",3
+0.07920881096875702,frozenset({'Strong_Neg'}),1
+0.07682625309058215,"frozenset({'Neutral', 'Strong_Down'})",2
+0.07660148347943357,"frozenset({'Normal', 'Strong_Down'})",2
+0.07426387952348842,"frozenset({'Oversold', 'Normal'})",2
+0.07358957069004271,"frozenset({'Strong_Pos', 'Neutral', 'Normal'})",3
+0.07084738143403012,"frozenset({'Strong_Up', 'Neutral', 'Normal'})",3
+0.06963362553382782,"frozenset({'Normal', 'Strong_Neg'})",2
+0.06689143627781524,"frozenset({'Overbought', 'Negative'})",2
+0.06113733423241178,"frozenset({'Overbought', 'Negative', 'Normal'})",3
+0.06095751854349292,"frozenset({'Normal', 'Neutral', 'Strong_Down'})",3
+0.05888963812092605,"frozenset({'Neutral', 'Strong_Neg'})",2
+0.05439424589795459,"frozenset({'Overbought', 'Mild_Down'})",2
+0.05358507529781974,"frozenset({'Normal', 'Neutral', 'Strong_Neg'})",3
+0.05156214879748258,"frozenset({'Neutral', 'High'})",2
+0.05093279388626658,"frozenset({'Overbought', 'Mild_Down', 'Normal'})",3
